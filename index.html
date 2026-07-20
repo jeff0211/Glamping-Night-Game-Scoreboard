@@ -187,32 +187,38 @@
             </div>
 
             <!-- Runners Up Area (2nd, 3rd, 4th) -->
-            <div id="runners-up-area" class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 hidden px-4 pb-8">
+            <div id="runners-up-area" class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 hidden px-4 pb-8 items-stretch">
                 
                 <!-- 2nd Place -->
-                <div id="place-2" class="runner-up-reveal flex flex-col items-center bg-slate-800/60 p-6 md:p-8 rounded-2xl border border-slate-400/40 backdrop-blur-sm shadow-xl relative overflow-hidden">
+                <div id="place-2" class="runner-up-reveal flex flex-col items-center bg-slate-800/60 p-6 md:p-8 rounded-2xl border border-slate-400/40 backdrop-blur-sm shadow-xl relative overflow-hidden h-full">
                     <div class="absolute inset-0 bg-gradient-to-b from-slate-400/5 to-transparent pointer-events-none"></div>
-                    <i class="fas fa-medal text-5xl md:text-6xl text-slate-300 drop-shadow-[0_0_15px_rgba(203,213,225,0.4)] mb-4 z-10"></i>
-                    <div class="text-slate-400 uppercase tracking-widest text-sm font-bold mb-2 z-10">Runner Up</div>
-                    <div id="name-2" class="text-2xl md:text-3xl font-bold text-white text-center mb-3 z-10 break-words max-w-full">Team</div>
-                    <div id="score-2" class="text-2xl font-mono text-slate-300 bg-black/40 px-5 py-2 rounded-xl border border-slate-500/40 z-10">00:00</div>
+                    <div class="flex flex-col items-center flex-grow w-full">
+                        <i class="fas fa-medal text-5xl md:text-6xl text-slate-300 drop-shadow-[0_0_15px_rgba(203,213,225,0.4)] mb-4 z-10"></i>
+                        <div class="text-slate-400 uppercase tracking-widest text-sm font-bold mb-2 z-10 text-center">Runner Up</div>
+                        <div id="name-2" class="text-2xl md:text-3xl font-bold text-white text-center mb-6 z-10 break-words w-full">Team</div>
+                    </div>
+                    <div id="score-2" class="text-2xl font-mono text-slate-300 bg-black/40 px-5 py-2 rounded-xl border border-slate-500/40 z-10 mt-auto">00:00</div>
                 </div>
                 
                 <!-- 3rd Place -->
-                <div id="place-3" class="runner-up-reveal flex flex-col items-center bg-amber-900/40 p-6 md:p-8 rounded-2xl border border-amber-700/50 backdrop-blur-sm shadow-xl relative overflow-hidden">
+                <div id="place-3" class="runner-up-reveal flex flex-col items-center bg-amber-900/40 p-6 md:p-8 rounded-2xl border border-amber-700/50 backdrop-blur-sm shadow-xl relative overflow-hidden h-full">
                     <div class="absolute inset-0 bg-gradient-to-b from-amber-700/10 to-transparent pointer-events-none"></div>
-                    <i class="fas fa-medal text-5xl md:text-6xl text-amber-600 drop-shadow-[0_0_15px_rgba(217,119,6,0.4)] mb-4 z-10"></i>
-                    <div class="text-amber-500/90 uppercase tracking-widest text-sm font-bold mb-2 z-10">2nd Runner Up</div>
-                    <div id="name-3" class="text-2xl md:text-3xl font-bold text-amber-50 text-center mb-3 z-10 break-words max-w-full">Team</div>
-                    <div id="score-3" class="text-2xl font-mono text-amber-200/90 bg-black/40 px-5 py-2 rounded-xl border border-amber-700/40 z-10">00:00</div>
+                    <div class="flex flex-col items-center flex-grow w-full">
+                        <i class="fas fa-medal text-5xl md:text-6xl text-amber-600 drop-shadow-[0_0_15px_rgba(217,119,6,0.4)] mb-4 z-10"></i>
+                        <div class="text-amber-500/90 uppercase tracking-widest text-sm font-bold mb-2 z-10 text-center">2nd Runner Up</div>
+                        <div id="name-3" class="text-2xl md:text-3xl font-bold text-amber-50 text-center mb-6 z-10 break-words w-full">Team</div>
+                    </div>
+                    <div id="score-3" class="text-2xl font-mono text-amber-200/90 bg-black/40 px-5 py-2 rounded-xl border border-amber-700/40 z-10 mt-auto">00:00</div>
                 </div>
 
                 <!-- 4th Place -->
-                <div id="place-4" class="runner-up-reveal flex flex-col items-center bg-orange-950/40 p-6 md:p-8 rounded-2xl border border-orange-900/40 backdrop-blur-sm shadow-xl relative overflow-hidden">
-                    <i class="fas fa-award text-5xl md:text-6xl text-orange-700 drop-shadow-[0_0_10px_rgba(194,65,12,0.4)] mb-4 z-10"></i>
-                    <div class="text-orange-600/90 uppercase tracking-widest text-sm font-bold mb-2 z-10">3rd Runner Up</div>
-                    <div id="name-4" class="text-2xl md:text-3xl font-bold text-orange-100/90 text-center mb-3 z-10 break-words max-w-full">Team</div>
-                    <div id="score-4" class="text-2xl font-mono text-orange-300/90 bg-black/40 px-5 py-2 rounded-xl border border-orange-900/40 z-10">00:00</div>
+                <div id="place-4" class="runner-up-reveal flex flex-col items-center bg-orange-950/40 p-6 md:p-8 rounded-2xl border border-orange-900/40 backdrop-blur-sm shadow-xl relative overflow-hidden h-full">
+                    <div class="flex flex-col items-center flex-grow w-full">
+                        <i class="fas fa-award text-5xl md:text-6xl text-orange-700 drop-shadow-[0_0_10px_rgba(194,65,12,0.4)] mb-4 z-10"></i>
+                        <div class="text-orange-600/90 uppercase tracking-widest text-sm font-bold mb-2 z-10 text-center">3rd Runner Up</div>
+                        <div id="name-4" class="text-2xl md:text-3xl font-bold text-orange-100/90 text-center mb-6 z-10 break-words w-full">Team</div>
+                    </div>
+                    <div id="score-4" class="text-2xl font-mono text-orange-300/90 bg-black/40 px-5 py-2 rounded-xl border border-orange-900/40 z-10 mt-auto">00:00</div>
                 </div>
 
             </div>
@@ -458,27 +464,25 @@
             runnersUpArea.classList.remove('hidden');
             
             title.classList.add('opacity-100');
-            subtitle.innerText = "Revealing placements...";
+            
+            // Immediately set the subtitle to the winning text
+            subtitle.innerText = "Tonight's Champions!";
+            subtitle.classList.replace('text-amber-200/70', 'text-yellow-300');
+            subtitle.classList.add('font-bold');
             subtitle.classList.add('opacity-100');
 
-            // Sequence Timing (Reveal 1st, then 2nd, 3rd, 4th)
+            // Sequence Timing (Reveal 1st immediately, then 2nd, 3rd, 4th)
             const delays = {
-                place1: 500,
-                place2: 2500,
-                place3: 4000,
-                place4: 5500
+                place1: 100,  // Almost instant
+                place2: 2000, // 2 seconds later
+                place3: 3500, // 3.5 seconds later
+                place4: 5000  // 5 seconds later
             };
 
-            // 1st Place (Champion)
+            // 1st Place (Champion) & Instant Confetti
             setTimeout(() => {
-                subtitle.innerText = "Tonight's Champions!";
-                subtitle.classList.replace('text-amber-200/70', 'text-yellow-300');
-                subtitle.classList.add('font-bold');
-                
                 winnerSpotlight.classList.add('active');
-                
-                // Fire confetti right as champion is revealed
-                setTimeout(fireConfetti, 100);
+                fireConfetti();
             }, delays.place1);
 
             // 2nd Place (Runner up)
